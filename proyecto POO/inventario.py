@@ -126,7 +126,6 @@ def registrar_venta(self, id_videojuego, cantidad, empleado):
         break
 
 def mostrar_ventas(self):
-    """Muestra las ventas registradas"""
     if not hasattr(self, 'matriz_ventas') or self.total_ventas == 0:
         print("\n📭 No hay ventas registradas aún")
         return

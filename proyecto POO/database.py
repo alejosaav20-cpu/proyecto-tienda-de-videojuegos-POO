@@ -5,9 +5,9 @@ from videojuego import Videojuego
 class Database:
     def __init__(self, archivo="inventario.json"):
         self.archivo = archivo
-    
+
+    #Guarda el inventario en un archivo JSON
     def guardar_inventario(self, inventario):
-        #Guarda el inventario en un archivo JSON
         datos = []
         
         for i in range(inventario.filas):
@@ -93,9 +93,8 @@ def guardar_pedidos(self, gestor_pedidos):
         return False
 
 def cargar_pedidos(self, gestor_pedidos):
-    """Carga el historial de pedidos"""
     if not os.path.exists('pedidos.json'):
-        return False
+         return False
     
     try:
         with open('pedidos.json', 'r', encoding='utf-8') as file:

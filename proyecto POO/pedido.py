@@ -9,7 +9,7 @@ class Pedido:
         self.id_videojuego = str(id_videojuego)  
         self.cantidad = cantidad
         self.fecha = datetime.datetime.now()
-        self.estado = "PENDIENTE"  # PENDIENTE, PROCESADO, ERROR
+        self.estado = "PENDIENTE"  
     
     def mostrar_resumen(self):
         fecha_str = self.fecha.strftime("%H:%M:%S")

@@ -1,15 +1,15 @@
-# Este archivo contiene las funciones que estaban en main.py originalmente
+# partes importante de main que tuve que poner aqui para ordenarlo mejor
+from empleado import Empleado
 
 from videojuego import Videojuego
 
 def agregar_videojuego(inventario):
-    """Función para agregar un nuevo videojuego"""
+    
     print("\n--- AGREGAR NUEVO VIDEOJUEGO ---")
     
     try:
         id_input = input("ID del videojuego (solo números): ").strip()
         
-        # Validar que sea número
         if not id_input.isdigit():
             print("❌ Error: El ID debe contener solo números")
             return

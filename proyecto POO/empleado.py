@@ -28,7 +28,6 @@ class Empleado:
         print(f"📝 Pedido registrado por {self.nombre} para juego ID: {id_videojuego}")
         return pedido
     
-    #mostrar la info de un empleado
     def mostrar_info(self):
         print(f"👤 Empleado: {self.nombre} (ID: {self.id_empleado})")
         print(f"   Cargo: {self.cargo}")
